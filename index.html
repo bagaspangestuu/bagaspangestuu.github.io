@@ -7,15 +7,15 @@
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
 :root {
-  --bg1: #0a0e27; --bg2: #1a1a3e;
-  --accent: #00d9ff; --accent2: #ff2e97;
+  --bg1: #140b33; --bg2: #2a1260;
+  --accent: #8b5cf6; --accent2: #ff4d8d;
   --text: #e8e8f0;
   --card: rgba(255,255,255,0.06);
   --border: rgba(255,255,255,0.12);
-  --shadow: rgba(0,217,255,0.3);
+  --shadow: rgba(139,92,246,0.3);
 }
 body.light {
-  --bg1: #f0f4ff; --bg2: #ffffff;
+  --bg1: #fff1f8; --bg2: #eef2ff;
   --text: #1a1a2e;
   --card: rgba(0,0,0,0.04);
   --border: rgba(0,0,0,0.1);
@@ -95,7 +95,7 @@ nav ul li a:hover::after { width: 100%; }
   animation-direction: reverse; animation-duration: 15s; }
 @keyframes rotate { to { transform: rotate(360deg); } }
 .avatar { position: absolute; inset: 45px; border-radius: 50%;
-  background: linear-gradient(45deg, #2F4BFF, #1a1a3e);
+  background: linear-gradient(45deg, #8b5cf6, #ff4d8d, #ffb703);
   background-size: 300% 300%;
   animation: gradientMove 5s ease infinite, float 4s ease-in-out infinite;
   display: flex; align-items: center; justify-content: center;
@@ -122,11 +122,11 @@ section { padding: 100px 6%; position: relative; }
   position: relative; overflow: hidden; text-decoration: none; color: inherit; display: block; cursor: pointer; }
 .about-card::before { content: ''; position: absolute; top: 0; left: -100%;
   width: 100%; height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(0,217,255,0.1), transparent);
+  background: linear-gradient(90deg, transparent, rgba(139,92,246,0.1), transparent);
   transition: left 0.6s; }
 .about-card:hover::before { left: 100%; }
 .about-card:hover { transform: translateY(-8px); border-color: var(--accent);
-  box-shadow: 0 20px 50px rgba(0,217,255,0.2); }
+  box-shadow: 0 20px 50px rgba(139,92,246,0.2); }
 .about-card .icon { font-size: 2.2em; margin-bottom: 15px; display: inline-block;
   animation: bounce 2s infinite; }
 @keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
@@ -159,7 +159,7 @@ section { padding: 100px 6%; position: relative; }
   box-shadow: 0 0 0 4px var(--bg1), 0 0 15px var(--accent); animation: pulseDot 2s infinite; }
 @keyframes pulseDot {
   0%,100% { box-shadow: 0 0 0 4px var(--bg1), 0 0 15px var(--accent); }
-  50% { box-shadow: 0 0 0 8px rgba(0,217,255,0.15), 0 0 25px var(--accent); } }
+  50% { box-shadow: 0 0 0 8px rgba(139,92,246,0.15), 0 0 25px var(--accent); } }
 .timeline-item .date { color: var(--accent); font-size: 0.85em; font-weight: 700;
   letter-spacing: 1px; margin-bottom: 6px; }
 .timeline-item h3 { font-size: 1.15em; margin-bottom: 5px; }
@@ -171,7 +171,7 @@ section { padding: 100px 6%; position: relative; }
 .project-card { background: var(--card); border: 1px solid var(--border); border-radius: 20px;
   overflow: hidden; transition: transform 0.4s, box-shadow 0.4s; cursor: pointer; }
 .project-card:hover { transform: translateY(-10px) scale(1.02);
-  box-shadow: 0 25px 50px rgba(0,217,255,0.25); }
+  box-shadow: 0 25px 50px rgba(139,92,246,0.25); }
 .project-thumb { height: 180px; display: flex; align-items: center; justify-content: center;
   font-size: 3.5em; position: relative; overflow: hidden; }
 .project-thumb::before { content: ''; position: absolute; inset: 0;
@@ -183,7 +183,7 @@ section { padding: 100px 6%; position: relative; }
 .project-info p { opacity: 0.75; font-size: 0.9em; line-height: 1.5; margin-bottom: 12px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag { padding: 4px 12px; font-size: 0.75em; border-radius: 20px;
-  background: rgba(0,217,255,0.15); border: 1px solid var(--accent); color: var(--accent); }
+  background: rgba(139,92,246,0.15); border: 1px solid var(--accent); color: var(--accent); }
 
 .contact-wrap { max-width: 700px; margin: 0 auto; background: var(--card);
   border: 1px solid var(--border); border-radius: 25px; padding: 40px;
@@ -266,7 +266,7 @@ button { touch-action: manipulation; }
 .ttt-cell:disabled { cursor: default; }
 .ttt-cell.x { color: var(--accent); }
 .ttt-cell.o { color: var(--accent2); }
-.ttt-cell.win { background: rgba(0,217,255,0.25); border-color: var(--accent); }
+.ttt-cell.win { background: rgba(139,92,246,0.25); border-color: var(--accent); }
 
 /* Memory */
 .mem-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 340px; margin: 0 auto; }
@@ -278,7 +278,7 @@ button { touch-action: manipulation; }
   font-size: 1.9em; border: 1px solid var(--border); }
 .mem-front { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff; font-weight: 800; }
 .mem-back { background: var(--card); transform: rotateY(180deg); }
-.mem-card.done .mem-back { border-color: var(--accent); background: rgba(0,217,255,0.18); }
+.mem-card.done .mem-back { border-color: var(--accent); background: rgba(139,92,246,0.18); }
 
 /* Snake */
 .snake-canvas { width: 100%; max-width: 300px; aspect-ratio: 1; border-radius: 12px;
@@ -334,6 +334,152 @@ button { touch-action: manipulation; }
 .web.active { display: block; }
 #games { min-height: 100vh; }
 .back-wrap { text-align: center; margin-top: 50px; }
+
+.pj-in { width: 100%; padding: 12px 14px; margin-bottom: 12px; border-radius: 12px; border: 1px solid var(--border);
+  background: rgba(0,0,0,0.25); color: var(--text); font-size: 1em; }
+body.light .pj-in { background: rgba(255,255,255,0.8); }
+.pj-row { display: flex; gap: 10px; } .pj-row > * { flex: 1; }
+.pj-lb { display: block; font-size: 0.9em; opacity: 0.85; margin-bottom: 6px; text-align: left; }
+.pj-res div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border); text-align: left; }
+.pj-res span { opacity: 0.75; } .pj-res b { text-align: right; word-break: break-all; }
+.pj-err { color: #ff8fb8; min-height: 1.3em; margin: 6px 0; font-size: 0.9em; }
+.pj-note { font-size: 0.82em; opacity: 0.65; line-height: 1.5; margin-top: 10px; text-align: left; }
+.pj-todo { list-style: none; text-align: left; }
+.pj-todo li { display: flex; align-items: center; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--border); }
+.pj-todo li input { width: 20px; height: 20px; accent-color: var(--accent); }
+.pj-todo li span { flex: 1; word-break: break-word; }
+.pj-todo li.done span { text-decoration: line-through; opacity: 0.5; }
+.pj-todo li button { background: transparent; border: 1px solid var(--border); color: var(--accent2); border-radius: 10px; padding: 5px 11px; cursor: pointer; }
+#web-game.only-games #proyek { display: none; }
+#web-game.only-proyek #games { display: none; }
+.pj-chk { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 4px 0 14px; text-align: left; font-size: 0.95em; }
+.pj-chk label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.pj-chk input { accent-color: var(--accent); width: 18px; height: 18px; }
+.pj-pw { font-family: Consolas, monospace; font-size: 1.15em; word-break: break-all; padding: 14px; border-radius: 12px;
+  border: 1px dashed var(--border); background: rgba(0,0,0,0.25); margin-bottom: 10px; min-height: 3em; text-align: left; }
+body.light .pj-pw { background: rgba(255,255,255,0.8); }
+.pj-bar { height: 8px; border-radius: 8px; background: var(--border); overflow: hidden; margin-bottom: 6px; }
+.pj-bar i { display: block; height: 100%; width: 0; transition: width .3s, background .3s; }
+
+/* ====== WEBSITE 3: BELAJAR JARINGAN ====== */
+#web-jaringan { --accent: #06d6a0; --accent2: #4cc9f0; --shadow: rgba(6,214,160,0.3); }
+#web-jaringan .tag { background: rgba(6,214,160,0.12); }
+.j-term { width: 100%; max-width: 420px; background: rgba(0,0,0,0.45); border: 1px solid var(--border); border-radius: 16px;
+  padding: 20px; font-family: Consolas, 'Courier New', monospace; font-size: 0.95em; line-height: 1.8; color: #c9ffe0; text-align: left; }
+.j-term b { color: var(--accent); font-weight: 600; } .j-term .dim { opacity: 0.55; }
+.osi-wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px; max-width: 1000px; margin: 0 auto; }
+.osi-list { display: flex; flex-direction: column; gap: 8px; }
+.osi-layer { display: flex; gap: 14px; align-items: center; padding: 13px 16px; border-radius: 14px; border: 1px solid var(--border);
+  background: var(--card); color: var(--text); cursor: pointer; text-align: left; font-size: 1em; transition: border-color .25s, background .25s, transform .25s; }
+.osi-layer:hover { border-color: var(--accent); transform: translateX(4px); }
+.osi-layer.on { border-color: var(--accent); background: rgba(6,214,160,0.12); }
+.osi-layer i { font-style: normal; font-weight: 800; color: var(--accent); min-width: 1.2em; }
+.osi-detail { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 26px; align-self: start; text-align: left; }
+.osi-detail h3 { color: var(--accent); font-size: 1.4em; margin-bottom: 14px; }
+.osi-detail p { line-height: 1.6; margin-bottom: 14px; opacity: 0.9; }
+.osi-detail div { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-top: 1px solid var(--border); }
+.osi-detail div span { opacity: 0.65; } .osi-detail div b { text-align: right; }
+.topo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; max-width: 1100px; margin: 0 auto; }
+.topo-grid .about-card { cursor: default; }
+.topo-grid .about-card p + p { margin-top: 8px; font-size: 0.92em; opacity: 0.7; }
+.port-box { max-width: 900px; margin: 0 auto; }
+.port-box input { width: 100%; padding: 13px 16px; margin-bottom: 16px; border-radius: 14px; border: 1px solid var(--border);
+  background: var(--card); color: var(--text); font-size: 1em; }
+.port-box input:focus-visible, .osi-layer:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.port-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+.port-box table { width: 100%; border-collapse: collapse; min-width: 560px; text-align: left; }
+.port-box th, .port-box td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
+.port-box th { color: var(--accent); font-size: 0.9em; background: var(--card); }
+.port-box tr:last-child td { border-bottom: 0; }
+.port-box td:first-child { font-family: Consolas, monospace; color: var(--accent2); white-space: nowrap; }
+.port-empty { text-align: center; padding: 18px; opacity: 0.65; display: none; }
+.alat-row { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+@media (max-width: 768px) { .osi-wrap { grid-template-columns: 1fr; } }
+
+/* ====== TAMPILAN BARU: WARNA-WARNI MODERN ====== */
+:root { --c3:#ffb703; --c4:#06d6a0; --c5:#4cc9f0; --grad:linear-gradient(90deg,#8b5cf6,#ff4d8d,#ffb703); }
+body { background: radial-gradient(circle at 15% 10%, rgba(255,77,141,.28), transparent 45%),
+  radial-gradient(circle at 85% 30%, rgba(76,201,240,.22), transparent 45%),
+  radial-gradient(circle at 50% 90%, rgba(255,183,3,.15), transparent 50%),
+  linear-gradient(160deg, var(--bg2), var(--bg1)); background-attachment: fixed; }
+body.light nav { background: rgba(255,255,255,.75); }
+.loader-logo, nav .logo, .hero-text h1 span, .section-title h2 { background: var(--grad); -webkit-background-clip: text; background-clip: text; }
+.section-title h2::after, .timeline::before { background: var(--grad); }
+.btn-primary, #backTop { background: var(--grad); }
+.btn-outline { border-color: var(--accent2); }
+.btn-outline:hover { background: var(--accent2); color: #fff; }
+.btn { box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+.hero-text .greeting, .typing { color: var(--accent2); }
+.avatar-ring { border-color: var(--accent2); }
+.avatar-ring:nth-child(2) { border-color: var(--c3); }
+
+/* kartu warna-warni bergilir */
+.about-grid > *:nth-child(5n+1), .projects-grid > *:nth-child(6n+1), .topo-grid > *:nth-child(5n+1) { --a:#8b5cf6; --b:#ff4d8d; }
+.about-grid > *:nth-child(5n+2), .projects-grid > *:nth-child(6n+2), .topo-grid > *:nth-child(5n+2) { --a:#06d6a0; --b:#4cc9f0; }
+.about-grid > *:nth-child(5n+3), .projects-grid > *:nth-child(6n+3), .topo-grid > *:nth-child(5n+3) { --a:#ffb703; --b:#ff4d8d; }
+.about-grid > *:nth-child(5n+4), .projects-grid > *:nth-child(6n+4), .topo-grid > *:nth-child(5n+4) { --a:#4cc9f0; --b:#8b5cf6; }
+.about-grid > *:nth-child(5n),   .projects-grid > *:nth-child(6n+5), .topo-grid > *:nth-child(5n)   { --a:#ff4d8d; --b:#ffb703; }
+.projects-grid > *:nth-child(6n)   { --a:#22c55e; --b:#06d6a0; }
+
+.about-card { border-top: 4px solid var(--a, var(--accent)); border-radius: 22px; }
+.about-card h3 { color: var(--a, var(--accent)); }
+.about-card:hover { border-color: var(--a); box-shadow: 0 20px 50px color-mix(in srgb, var(--a) 35%, transparent); }
+.about-card::before { background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--a, #8b5cf6) 18%, transparent), transparent); }
+
+/* proyek */
+.project-card { border-radius: 24px; border: 2px solid transparent;
+  background: linear-gradient(var(--bg2), var(--bg2)) padding-box, linear-gradient(135deg, var(--a,#8b5cf6), var(--b,#ff4d8d)) border-box; }
+body.light .project-card { background: linear-gradient(#fff,#fff) padding-box, linear-gradient(135deg, var(--a,#8b5cf6), var(--b,#ff4d8d)) border-box; }
+.project-card:hover { transform: translateY(-10px) rotate(-.6deg); box-shadow: 0 25px 50px color-mix(in srgb, var(--a) 40%, transparent); }
+.project-thumb { isolation: isolate; height: 170px; font-size: 4em; }
+.project-thumb::before { z-index: -1; background: linear-gradient(135deg, var(--a,#8b5cf6), var(--b,#ff4d8d)); opacity: .9; }
+.project-card:hover .project-thumb::before { opacity: 1; }
+.project-info h3 { color: var(--a); }
+.tag { background: color-mix(in srgb, var(--a, #8b5cf6) 15%, transparent); border-color: var(--a, #8b5cf6); color: var(--a, #8b5cf6); }
+.project-card .play-btn, .project-card .btn { background: linear-gradient(90deg, var(--a,#8b5cf6), var(--b,#ff4d8d)); color: #fff; border: none; }
+
+.skill-item { border-left: 5px solid var(--accent2); }
+.skill-list .skill-item:nth-child(4n+1), .skills-list .skill-item:nth-child(4n+1) { border-left-color: #8b5cf6; }
+.skills-list .skill-item:nth-child(4n+2) { border-left-color: #ff4d8d; }
+.skills-list .skill-item:nth-child(4n+3) { border-left-color: #ffb703; }
+.skills-list .skill-item:nth-child(4n)   { border-left-color: #06d6a0; }
+.skill-dot { background: var(--grad); }
+.skill-fill { background: var(--grad); }
+.timeline-item::before { background: var(--accent2); }
+.timeline-item .date { color: var(--accent2); }
+.contact-item:hover { border-color: var(--accent2); }
+.gm-box { border-color: var(--accent2); }
+#web-jaringan .btn-primary { background: linear-gradient(90deg,#06d6a0,#4cc9f0,#8b5cf6); }
+
+/* ====== BACAAN MATERI TJKT ====== */
+.baca-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+.baca-card { --a:#8b5cf6; --b:#ff4d8d; border-radius: 20px; border: 2px solid transparent; overflow: hidden;
+  background: linear-gradient(var(--bg2),var(--bg2)) padding-box, linear-gradient(135deg,var(--a),var(--b)) border-box;
+  transition: box-shadow .3s, transform .3s; }
+body.light .baca-card { background: linear-gradient(#fff,#fff) padding-box, linear-gradient(135deg,var(--a),var(--b)) border-box; }
+.baca-card:nth-child(6n+2) { --a:#06d6a0; --b:#4cc9f0; }
+.baca-card:nth-child(6n+3) { --a:#ffb703; --b:#ff4d8d; }
+.baca-card:nth-child(6n+4) { --a:#4cc9f0; --b:#8b5cf6; }
+.baca-card:nth-child(6n+5) { --a:#ff4d8d; --b:#ffb703; }
+.baca-card:nth-child(6n)   { --a:#22c55e; --b:#06d6a0; }
+.baca-card:hover, .baca-card[open] { box-shadow: 0 14px 36px color-mix(in srgb, var(--a) 35%, transparent); }
+.baca-card summary { list-style: none; display: flex; align-items: center; gap: 16px; padding: 18px 20px; cursor: pointer; }
+.baca-card summary::-webkit-details-marker { display: none; }
+.baca-card summary:focus-visible { outline: 3px solid var(--a); outline-offset: -3px; border-radius: 18px; }
+.baca-ico { flex: none; width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center;
+  font-size: 1.8em; background: linear-gradient(135deg,var(--a),var(--b)); }
+.baca-head { flex: 1; display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.baca-head > b { font-size: 1.08em; line-height: 1.35; color: var(--a); }
+.baca-arrow { font-size: 1.4em; opacity: .7; transition: transform .3s; }
+.baca-card[open] .baca-arrow { transform: rotate(180deg); }
+.baca-body { padding: 4px 24px 24px 24px; text-align: left; line-height: 1.75; font-size: .97em; border-top: 1px dashed var(--border); }
+.baca-body p { margin-top: 14px; opacity: .92; }
+.baca-body ul { margin: 12px 0 0 22px; opacity: .92; }
+.baca-body li { margin-bottom: 7px; }
+.baca-body code { font-family: Consolas, monospace; padding: 2px 7px; border-radius: 7px; font-size: .92em;
+  background: color-mix(in srgb, var(--a) 16%, transparent); color: var(--a); }
+.baca-body b { color: var(--text); }
+@media (max-width: 520px) { .baca-card summary { padding: 14px; gap: 12px; } .baca-ico { width: 46px; height: 46px; font-size: 1.5em; } .baca-body { padding: 4px 16px 20px; } }
 </style>
 
 <body>
@@ -353,7 +499,9 @@ button { touch-action: manipulation; }
     <li><a href="#about">Data Diri</a></li>
     <li><a href="#skills">Skill</a></li>
     <li><a href="#pendidikan">Pendidikan</a></li>
-    <li><a href="#game" data-web="game">🎮 Game</a></li>
+    <li><a href="#game" data-web="game" data-target="games">🎮 Game</a></li>
+    <li><a href="#proyek" data-web="game" data-target="proyek">📖 Bacaan TJKT</a></li>
+    <li><a href="#jaringan" data-web="jaringan">🌐 Belajar Jaringan</a></li>
     <li><a href="#experience">Pengalaman</a></li>
     <li><a href="#contact">Kontak</a></li>
   </ul>
@@ -373,7 +521,9 @@ button { touch-action: manipulation; }
     </p>
     <div class="hero-buttons">
       <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
-      <a href="#game" data-web="game" class="btn btn-outline">🎮 Main Game</a>
+      <a href="#game" data-web="game" data-target="games" class="btn btn-outline">🎮 Main Game</a>
+      <a href="#proyek" data-web="game" data-target="proyek" class="btn btn-outline">📖 Baca Materi TJKT</a>
+      <a href="#jaringan" data-web="jaringan" class="btn btn-outline">🌐 Belajar Jaringan</a>
     </div>
   </div>
   <div class="hero-visual">
@@ -542,12 +692,13 @@ button { touch-action: manipulation; }
 
 </div>
 
-<div class="web" id="web-game">
+<div class="web only-games" id="web-game">
 <nav>
   <div class="logo">Rizky.</div>
   <ul>
     <li><a href="#portfolio" data-web="portfolio">← Portofolio</a></li>
-    <li><a href="#games">🎮 Game</a></li>
+    <li><a href="#games" data-view="games">🎮 Game</a></li>
+    <li><a href="#proyek" data-view="proyek">📖 Bacaan TJKT</a></li>
   </ul>
   <div class="nav-right"><button class="theme-toggle" >🌙</button><button class="menu-btn"  aria-label="Menu">☰</button></div>
 </nav>
@@ -619,7 +770,196 @@ button { touch-action: manipulation; }
   <div class="back-wrap"><a href="#portfolio" data-web="portfolio" class="btn btn-outline">← Kembali ke Portofolio</a></div>
 </section>
 
+<section id="proyek">
+  <div class="section-title reveal">
+    <h2>📖 Bacaan Materi TJKT</h2>
+    <p>Ringkasan materi Teknik Jaringan Komputer dan Telekomunikasi. Klik judul untuk membuka bacaannya.</p>
+  </div>
+  <div class="baca-list">
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">🖧</span><span class="baca-head"><b>1. Jaringan Komputer & Jenis-Jenisnya</b><span class="tags"><span class="tag">Dasar</span><span class="tag">Pengantar</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<p>Jaringan komputer adalah sekumpulan perangkat (komputer, ponsel, printer, server) yang saling terhubung supaya bisa bertukar data dan berbagi sumber daya seperti file, printer, dan koneksi internet.</p>
+<p><b>Jenis berdasarkan jangkauan:</b></p>
+<ul><li><b>PAN</b> (Personal Area Network): jangkauan beberapa meter, misalnya Bluetooth antara ponsel dan earphone.</li>
+<li><b>LAN</b> (Local Area Network): satu ruangan atau gedung, misalnya lab komputer sekolah.</li>
+<li><b>MAN</b> (Metropolitan Area Network): satu kota atau kawasan, misalnya jaringan antar kantor dinas dalam satu kota.</li>
+<li><b>WAN</b> (Wide Area Network): antar kota, negara, bahkan benua. Internet adalah WAN terbesar.</li></ul>
+<p><b>Berdasarkan peran:</b> pada <i>client-server</i> ada server yang melayani banyak client, sedangkan pada <i>peer-to-peer</i> semua komputer setara dan saling berbagi langsung.</p>
+      </div>
+    </details>
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">🔌</span><span class="baca-head"><b>2. Perangkat Jaringan</b><span class="tags"><span class="tag">Perangkat</span><span class="tag">Dasar</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<ul><li><b>NIC</b> (Network Interface Card): kartu jaringan di tiap perangkat, punya alamat MAC unik.</li>
+<li><b>Hub</b>: meneruskan data ke semua port tanpa memilih tujuan, sehingga boros dan kurang aman. Kini jarang dipakai.</li>
+<li><b>Switch</b>: meneruskan data hanya ke port tujuan berdasarkan alamat MAC. Bekerja di Layer 2 OSI.</li>
+<li><b>Router</b>: menghubungkan jaringan yang berbeda (misalnya LAN dengan internet) dan memilih jalur terbaik berdasarkan alamat IP. Bekerja di Layer 3.</li>
+<li><b>Access Point</b>: memancarkan sinyal Wi-Fi agar perangkat nirkabel bisa masuk ke jaringan kabel.</li>
+<li><b>Modem</b>: mengubah sinyal dari penyedia layanan internet (ISP) menjadi sinyal yang dipahami jaringan lokal, dan sebaliknya.</li>
+<li><b>Firewall</b>: menyaring lalu lintas masuk dan keluar sesuai aturan keamanan.</li></ul>
+<p>Di rumah, modem, router, switch kecil, dan access point sering digabung dalam satu kotak yang biasa disebut &ldquo;router Wi-Fi&rdquo;.</p>
+      </div>
+    </details>
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">🔢</span><span class="baca-head"><b>3. Alamat IP & Subnet Mask</b><span class="tags"><span class="tag">Pengalamatan</span><span class="tag">Menengah</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<p>Alamat IP adalah identitas perangkat di jaringan. IPv4 terdiri dari 32 bit, ditulis sebagai empat angka 0 sampai 255 yang dipisah titik, contoh <code>192.168.1.10</code>. IPv6 memakai 128 bit untuk menjawab keterbatasan alamat IPv4.</p>
+<p><b>Subnet mask</b> memisahkan bagian <i>network</i> dan bagian <i>host</i> dari sebuah alamat. Contoh: <code>255.255.255.0</code> sama dengan <code>/24</code>, artinya 24 bit pertama adalah network dan 8 bit sisanya untuk host.</p>
+<p><b>Rumus jumlah host:</b> 2<sup>n</sup> &minus; 2, dengan n adalah jumlah bit host. Untuk /24, n = 8 sehingga ada 254 host yang bisa dipakai (dikurangi alamat network dan broadcast).</p>
+<p><b>Kelas IPv4 klasik:</b> Kelas A 1&ndash;126, Kelas B 128&ndash;191, Kelas C 192&ndash;223. Rentang 127.x.x.x dipakai untuk loopback (komputer sendiri).</p>
+<p><b>Alamat privat</b> (tidak dirutekan di internet): <code>10.0.0.0/8</code>, <code>172.16.0.0/12</code> (172.16 sampai 172.31), dan <code>192.168.0.0/16</code>.</p>
+<p>Kamu bisa berlatih di halaman Belajar Jaringan lewat Kalkulator Subnet dan Konverter Bilangan.</p>
+      </div>
+    </details>
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">🧵</span><span class="baca-head"><b>4. Kabel UTP & Konektor RJ-45</b><span class="tags"><span class="tag">Praktik</span><span class="tag">Praktik</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<p>Kabel UTP (Unshielded Twisted Pair) berisi 4 pasang kabel yang dipilin untuk mengurangi gangguan antar kabel. Ujungnya dipasang konektor RJ-45 memakai tang <i>crimping</i>.</p>
+<p><b>Urutan warna T568B</b> (dari pin 1 sampai 8): putih-oranye, oranye, putih-hijau, biru, putih-biru, hijau, putih-coklat, coklat.</p>
+<p><b>Urutan T568A</b>: putih-hijau, hijau, putih-oranye, biru, putih-biru, oranye, putih-coklat, coklat.</p>
+<ul><li><b>Straight</b>: kedua ujung memakai urutan yang sama. Dipakai untuk menghubungkan perangkat yang berbeda jenis, misalnya komputer ke switch.</li>
+<li><b>Crossover</b>: satu ujung T568A dan ujung lain T568B. Dulu dipakai untuk perangkat sejenis, misalnya komputer ke komputer. Perangkat modern umumnya punya Auto-MDIX sehingga kabel straight pun cukup.</li></ul>
+<p><b>Kategori kabel:</b> Cat5e mendukung hingga 1 Gbps, Cat6 hingga 10 Gbps pada jarak pendek. Panjang maksimal satu segmen UTP adalah 100 meter.</p>
+<p><b>Alat uji:</b> LAN tester untuk memeriksa apakah kedelapan kabel tersambung dengan benar.</p>
+      </div>
+    </details>
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">📡</span><span class="baca-head"><b>5. Jaringan Nirkabel & Serat Optik</b><span class="tags"><span class="tag">Telekomunikasi</span><span class="tag">Menengah</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<p><b>Wi-Fi</b> (standar IEEE 802.11) memakai gelombang radio. Dua pita yang paling umum:</p>
+<ul><li><b>2,4 GHz</b>: jangkauan lebih luas dan lebih tembus dinding, tetapi lebih lambat dan mudah terganggu perangkat lain seperti microwave dan Bluetooth.</li>
+<li><b>5 GHz</b>: lebih cepat dan lebih sepi gangguan, tetapi jangkauannya lebih pendek.</li></ul>
+<p>Keamanan Wi-Fi sebaiknya memakai <b>WPA2</b> atau <b>WPA3</b>. Hindari WEP dan jaringan terbuka tanpa kata sandi.</p>
+<p><b>Serat optik</b> mengirim data berupa cahaya melalui inti kaca yang sangat tipis. Keunggulannya: kecepatan dan kapasitas besar, jarak jauh, serta kebal gangguan elektromagnetik.</p>
+<ul><li><b>Single-mode</b>: inti sangat kecil, untuk jarak jauh (puluhan kilometer).</li>
+<li><b>Multi-mode</b>: inti lebih besar, untuk jarak pendek seperti dalam gedung atau kampus.</li></ul>
+<p>Layanan internet rumah berbasis fiber sering disebut FTTH (Fiber To The Home).</p>
+      </div>
+    </details>
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">🛡️</span><span class="baca-head"><b>6. Keamanan Jaringan Dasar</b><span class="tags"><span class="tag">Keamanan</span><span class="tag">Penting</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<p>Keamanan jaringan menjaga tiga hal utama yang dikenal sebagai <b>CIA</b>: <i>Confidentiality</i> (kerahasiaan), <i>Integrity</i> (keutuhan data), dan <i>Availability</i> (ketersediaan layanan).</p>
+<p><b>Langkah dasar yang bisa langsung diterapkan:</b></p>
+<ul><li>Ganti nama pengguna dan kata sandi bawaan router.</li>
+<li>Gunakan kata sandi panjang dan unik, serta aktifkan verifikasi dua langkah di akun penting.</li>
+<li>Pakai enkripsi WPA2/WPA3 untuk Wi-Fi dan perbarui firmware perangkat secara berkala.</li>
+<li>Aktifkan firewall dan matikan layanan yang tidak dipakai (misalnya Telnet, ganti dengan SSH).</li>
+<li>Waspadai <i>phishing</i>: jangan klik tautan atau lampiran dari pengirim yang mencurigakan.</li>
+<li>Buat cadangan (backup) data penting secara rutin.</li></ul>
+<p><b>Istilah yang perlu dikenal:</b> <i>VPN</i> mengenkripsi koneksi lewat jaringan publik, <i>HTTPS</i> mengenkripsi data antara browser dan situs web, dan <i>DDoS</i> adalah serangan yang membanjiri layanan dengan lalu lintas hingga tidak bisa diakses.</p>
+      </div>
+    </details>
+    <details class="baca-card reveal">
+      <summary><span class="baca-ico">🧰</span><span class="baca-head"><b>7. Troubleshooting Jaringan</b><span class="tags"><span class="tag">Praktik</span><span class="tag">Praktik</span></span></span><span class="baca-arrow" aria-hidden="true">▾</span></summary>
+      <div class="baca-body">
+<p>Saat koneksi bermasalah, periksa dari bawah ke atas mengikuti lapisan OSI: kabel dan lampu indikator dulu, baru pengaturan IP, lalu DNS dan aplikasi.</p>
+<p><b>Perintah yang sering dipakai</b> (Windows; di Linux padanannya <code>ip a</code> dan <code>traceroute</code>):</p>
+<ul><li><code>ipconfig /all</code>: melihat alamat IP, gateway, dan DNS perangkat.</li>
+<li><code>ping 127.0.0.1</code>: menguji tumpukan TCP/IP di komputer sendiri.</li>
+<li><code>ping</code> alamat gateway: menguji koneksi ke router.</li>
+<li><code>ping 8.8.8.8</code>: menguji koneksi ke internet tanpa melibatkan DNS.</li>
+<li><code>ping google.com</code>: kalau yang sebelumnya berhasil tetapi ini gagal, masalahnya kemungkinan di DNS.</li>
+<li><code>tracert google.com</code>: melihat jalur paket melewati router mana saja dan di mana ia tersendat.</li>
+<li><code>nslookup google.com</code>: menguji penerjemahan nama domain menjadi alamat IP.</li></ul>
+<p><b>Gejala umum:</b> alamat 169.254.x.x berarti perangkat gagal mendapat IP dari DHCP. IP ganda dalam satu jaringan menyebabkan koneksi putus-nyambung.</p>
+      </div>
+    </details>
+  </div>
+  <div class="back-wrap"><a href="#portfolio" data-web="portfolio" class="btn btn-outline">← Kembali ke Portofolio</a></div>
+</section>
 
+
+
+</div>
+
+<div class="web" id="web-jaringan">
+<nav>
+  <div class="logo">Jaringan.</div>
+  <ul>
+    <li><a href="#portfolio" data-web="portfolio">← Portofolio</a></li>
+    <li><a href="#j-osi">Model OSI</a></li>
+    <li><a href="#j-topologi">Topologi</a></li>
+    <li><a href="#j-port">Port</a></li>
+    <li><a href="#j-alat">Alat</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" >🌙</button><button class="menu-btn"  aria-label="Menu">☰</button></div>
+</nav>
+
+<section class="hero" id="j-home">
+  <div class="hero-text">
+    <div class="greeting">CATATAN BELAJAR TJKT</div>
+    <h1>Jaringan komputer, <span>dijelaskan singkat</span></h1>
+    <p class="desc">Ringkasan yang saya pakai untuk belajar: model OSI, topologi, dan port yang sering muncul. Semuanya bisa diklik dan dicoba langsung.</p>
+    <div class="hero-buttons">
+      <a href="#j-osi" class="btn btn-primary" data-scroll>Mulai dari Model OSI</a>
+      <a href="#j-alat" class="btn btn-outline" data-scroll>🛠️ Coba Alat</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="j-term" role="img" aria-label="Contoh perintah ping di terminal">
+      <div><b>$</b> ping 192.168.1.1</div>
+      <div class="dim">64 bytes from 192.168.1.1</div>
+      <div class="dim">time=2.1 ms</div>
+      <div class="dim">64 bytes from 192.168.1.1</div>
+      <div class="dim">time=1.8 ms</div>
+      <div><b>$</b> _</div>
+    </div>
+  </div>
+</section>
+
+<section id="j-osi">
+  <div class="section-title reveal">
+    <h2>Model OSI</h2>
+    <p>7 lapisan, dari aplikasi sampai kabel. Klik satu lapisan untuk melihat detailnya.</p>
+  </div>
+  <div class="osi-wrap reveal">
+    <div class="osi-list" id="osiList"></div>
+    <div class="osi-detail" id="osiDetail" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="j-topologi">
+  <div class="section-title reveal">
+    <h2>Topologi Jaringan</h2>
+    <p>Cara perangkat disusun dan dihubungkan satu sama lain.</p>
+  </div>
+  <div class="topo-grid">
+    <div class="about-card reveal"><div class="icon">⭐</div><h3>Star</h3><p>Semua perangkat terhubung ke satu switch. Ini yang paling umum di LAN sekolah dan rumah.</p><p>Satu kabel putus hanya memutus satu perangkat. Tapi kalau switch pusat mati, semuanya ikut putus.</p></div>
+    <div class="about-card reveal"><div class="icon">🚌</div><h3>Bus</h3><p>Semua perangkat memakai satu kabel utama bersama.</p><p>Murah dan sederhana, tapi kalau kabel utama putus, jaringan terganggu.</p></div>
+    <div class="about-card reveal"><div class="icon">🔄</div><h3>Ring</h3><p>Perangkat tersambung melingkar, data berjalan dari satu perangkat ke berikutnya.</p><p>Alurnya teratur, tapi satu titik putus bisa mengganggu seluruh cincin.</p></div>
+    <div class="about-card reveal"><div class="icon">🕸️</div><h3>Mesh</h3><p>Setiap perangkat punya banyak jalur ke perangkat lain.</p><p>Sangat andal karena ada jalur cadangan, tapi butuh banyak kabel dan biayanya besar.</p></div>
+    <div class="about-card reveal"><div class="icon">🌳</div><h3>Tree</h3><p>Gabungan beberapa star yang disusun bertingkat, cocok untuk gedung atau kampus.</p><p>Mudah diperluas, tapi bergantung pada jalur utama yang menghubungkan tiap tingkat.</p></div>
+  </div>
+</section>
+
+<section id="j-port">
+  <div class="section-title reveal">
+    <h2>Port Umum</h2>
+    <p>Ketik nama layanan atau nomor port untuk mencari.</p>
+  </div>
+  <div class="port-box reveal">
+    <input type="search" id="portQ" placeholder="Contoh: 443 atau DNS" aria-label="Cari port" autocomplete="off">
+    <div class="port-scroll"><table>
+      <thead><tr><th>Port</th><th>Layanan</th><th>Fungsi</th><th>Protokol</th></tr></thead>
+      <tbody id="portBody"></tbody>
+    </table></div>
+    <div class="port-empty" id="portEmpty">Tidak ada yang cocok. Coba kata kunci lain.</div>
+  </div>
+</section>
+
+<section id="j-alat">
+  <div class="section-title reveal">
+    <h2>Alat Bantu</h2>
+    <p>Dua alat bantu jaringan yang saya buat sendiri.</p>
+  </div>
+  <div class="alat-row reveal">
+    <button class="btn btn-primary" onclick="openGame('subnet')">🧮 Kalkulator Subnet</button>
+    <button class="btn btn-primary" onclick="openGame('bil')">🔢 Konverter Bilangan</button>
+  </div>
+  <div class="back-wrap"><a href="#portfolio" data-web="portfolio" class="btn btn-outline">← Kembali ke Portofolio</a></div>
+</section>
 </div>
 
 <footer>
@@ -694,7 +1034,8 @@ function initParticles() {
       y: Math.random() * canvas.height,
       r: Math.random() * 2 + 0.5,
       vx: (Math.random() - 0.5) * 0.5,
-      vy: (Math.random() - 0.5) * 0.5
+      vy: (Math.random() - 0.5) * 0.5,
+      c: ['rgba(139,92,246,0.7)','rgba(255,77,141,0.7)','rgba(255,183,3,0.7)','rgba(6,214,160,0.7)','rgba(76,201,240,0.7)'][i % 5]
     });
   }
 }
@@ -707,7 +1048,7 @@ function drawParticles() {
     if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
     ctx.beginPath();
     ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(0,217,255,0.6)';
+    ctx.fillStyle = p.c;
     ctx.fill();
   });
   for (let i = 0; i < particles.length; i++) {
@@ -719,7 +1060,7 @@ function drawParticles() {
         ctx.beginPath();
         ctx.moveTo(particles[i].x, particles[i].y);
         ctx.lineTo(particles[j].x, particles[j].y);
-        ctx.strokeStyle = `rgba(0,217,255,${0.15 * (1 - dist/120)})`;
+        ctx.strokeStyle = `rgba(139,92,246,${0.15 * (1 - dist/120)})`;
         ctx.lineWidth = 0.6;
         ctx.stroke();
       }
@@ -760,23 +1101,37 @@ themeBtns.forEach(btn => btn.addEventListener('click', () => {
 }));
 
 // ====== PINDAH ANTAR WEB (Portofolio <-> Game) ======
-const TITLES = { portfolio: 'Rizky Bagas Pangestu — Portofolio', game: 'Game — Rizky Bagas Pangestu' };
+const TITLES = { portfolio: 'Rizky Bagas Pangestu — Portofolio', game: 'Game — Rizky Bagas Pangestu', jaringan: 'Belajar Jaringan — Rizky Bagas Pangestu' };
 function showWeb(name, fromHash) {
   if (!TITLES[name]) name = 'portfolio';
   if (name !== 'game' && typeof closeGame === 'function') closeGame();
   document.querySelectorAll('.web').forEach(w => w.classList.toggle('active', w.id === 'web-' + name));
   document.title = TITLES[name];
   window.scrollTo(0, 0);
-  if (!fromHash) { try { history.replaceState(null, '', name === 'game' ? '#game' : '#portfolio'); } catch (e) {} }
+  if (!fromHash) { try { history.replaceState(null, '', name === 'game' ? '#game' : name === 'jaringan' ? '#jaringan' : '#portfolio'); } catch (e) {} }
 }
 document.querySelectorAll('[data-web]').forEach(a => a.addEventListener('click', e => {
   e.preventDefault(); showWeb(a.dataset.web);
+  if (a.dataset.target) setGameView(a.dataset.target);
 }));
+function setGameView(v) {
+  const w = document.getElementById('web-game');
+  w.classList.toggle('only-games', v !== 'proyek');
+  w.classList.toggle('only-proyek', v === 'proyek');
+  window.scrollTo(0, 0);
+  try { history.replaceState(null, '', v === 'proyek' ? '#proyek' : '#game'); } catch (e) {}
+}
+document.querySelectorAll('[data-view]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault(); setGameView(a.dataset.view);
+}));
+if (location.hash === '#proyek') { showWeb('game', true); setGameView('proyek'); }
 window.addEventListener('hashchange', () => {
   if (location.hash === '#game') showWeb('game', true);
+  else if (location.hash === '#jaringan') showWeb('jaringan', true);
   else if (location.hash === '#portfolio') showWeb('portfolio', true);
 });
 if (location.hash === '#game') showWeb('game', true);
+if (location.hash === '#jaringan') showWeb('jaringan', true);
 
 // ====== REVEAL SCROLL ======
 const reveals = document.querySelectorAll('.reveal');
@@ -1172,6 +1527,231 @@ document.querySelectorAll('nav').forEach(nv => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// ====== PROYEK (mini project) ======
+GAMES.subnet = { title: '🧮 Kalkulator Subnet IPv4', init(el) {
+  el.innerHTML = `<div class="pj-row"><div><label class="pj-lb">Alamat IP</label><input class="pj-in" id="pjIp" value="192.168.1.10" autocomplete="off"></div>
+    <div style="max-width:100px"><label class="pj-lb">CIDR (/)</label><input class="pj-in" id="pjC" type="number" min="0" max="32" value="24"></div></div>
+    <button class="btn btn-primary gm-btn" id="pjGo">Hitung</button><div class="pj-err" id="pjErr"></div><div class="pj-res" id="pjOut"></div>`;
+  const toStr = n => [n >>> 24, (n >>> 16) & 255, (n >>> 8) & 255, n & 255].join('.');
+  const toBin = n => toStr(n).split('.').map(o => (+o).toString(2).padStart(8, '0')).join('.');
+  const parse = s => { const p = s.trim().split('.');
+    if (p.length !== 4 || p.some(x => !/^\d{1,3}$/.test(x) || +x > 255)) return null;
+    return ((+p[0] << 24) | (+p[1] << 16) | (+p[2] << 8) | +p[3]) >>> 0; };
+  const err = el.querySelector('#pjErr'), out = el.querySelector('#pjOut');
+  function hitung() {
+    const ip = parse(el.querySelector('#pjIp').value), c = parseInt(el.querySelector('#pjC').value, 10);
+    if (ip === null) { err.textContent = 'Alamat IP tidak valid. Contoh: 192.168.1.10'; out.innerHTML = ''; return; }
+    if (isNaN(c) || c < 0 || c > 32) { err.textContent = 'CIDR harus antara 0 dan 32.'; out.innerHTML = ''; return; }
+    err.textContent = '';
+    const mask = c === 0 ? 0 : (0xFFFFFFFF << (32 - c)) >>> 0;
+    const net = (ip & mask) >>> 0, bc = (net | (~mask >>> 0)) >>> 0;
+    const hosts = c >= 31 ? (c === 31 ? 2 : 1) : Math.pow(2, 32 - c) - 2;
+    const first = c >= 31 ? net : net + 1, last = c >= 31 ? bc : bc - 1;
+    const rows = [['Network', toStr(net) + '/' + c], ['Subnet mask', toStr(mask)], ['Mask (biner)', toBin(mask)],
+      ['Broadcast', toStr(bc)], ['Host pertama', toStr(first)], ['Host terakhir', toStr(last)],
+      ['Host yang bisa dipakai', hosts.toLocaleString('id-ID')]];
+    out.innerHTML = rows.map(r => '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>').join('');
+  }
+  el.querySelector('#pjGo').onclick = hitung;
+  el.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') hitung(); }));
+  hitung();
+} };
+
+GAMES.todo = { title: '✅ To-Do List', init(el) {
+  el.innerHTML = `<div class="pj-row"><input class="pj-in" id="pjT" placeholder="Contoh: Selesaikan laporan jaringan" autocomplete="off" style="margin-bottom:0">
+    <button class="btn btn-primary gm-btn" id="pjAdd" style="flex:0 0 auto;margin-top:0">Tambah</button></div>
+    <div class="gm-info" id="pjCnt" style="margin-top:14px"></div><ul class="pj-todo" id="pjList"></ul>
+    <p class="pj-note" id="pjEmpty">Belum ada tugas. Tulis satu di atas, lalu klik Tambah.</p>
+    <button class="btn btn-outline gm-btn" id="pjClr">Hapus yang selesai</button>`;
+  let items = [];
+  try { items = JSON.parse(localStorage.getItem('todo-rizky') || '[]'); } catch (e) { items = []; }
+  const save = () => { try { localStorage.setItem('todo-rizky', JSON.stringify(items)); } catch (e) {} };
+  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const list = el.querySelector('#pjList'), inp = el.querySelector('#pjT');
+  function render() {
+    list.innerHTML = items.map((x, i) => '<li class="' + (x.d ? 'done' : '') + '"><input type="checkbox" ' + (x.d ? 'checked' : '') + ' data-i="' + i + '" aria-label="Selesai"><span>' + esc(x.t) + '</span><button data-x="' + i + '">Hapus</button></li>').join('');
+    el.querySelector('#pjCnt').textContent = items.filter(x => !x.d).length + ' tugas tersisa';
+    el.querySelector('#pjEmpty').style.display = items.length ? 'none' : 'block';
+  }
+  function tambah() { const v = inp.value.trim(); if (!v) { inp.focus(); return; }
+    items.push({ t: v, d: false }); inp.value = ''; save(); render(); inp.focus(); }
+  el.querySelector('#pjAdd').onclick = tambah;
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') tambah(); });
+  list.addEventListener('click', e => { const i = e.target.dataset.i, x = e.target.dataset.x;
+    if (i !== undefined) { items[i].d = e.target.checked; save(); render(); }
+    if (x !== undefined) { items.splice(+x, 1); save(); render(); } });
+  el.querySelector('#pjClr').onclick = () => { items = items.filter(x => !x.d); save(); render(); };
+  render();
+} };
+
+GAMES.sandi = { title: '🔐 Generator Password', init(el) {
+  el.innerHTML = `<div class="pj-pw" id="pjPw" aria-live="polite"></div>
+    <div class="pj-bar"><i id="pjBar"></i></div><div class="pj-note" id="pjLvl" style="margin:0 0 14px"></div>
+    <label class="pj-lb">Panjang: <b id="pjLenV">16</b> karakter</label>
+    <input type="range" id="pjLen" min="6" max="32" value="16" style="width:100%;accent-color:var(--accent);margin-bottom:14px">
+    <div class="pj-chk"><label><input type="checkbox" id="pjUp" checked>Huruf besar</label><label><input type="checkbox" id="pjLo" checked>Huruf kecil</label>
+      <label><input type="checkbox" id="pjNum" checked>Angka</label><label><input type="checkbox" id="pjSym" checked>Simbol</label></div>
+    <div class="pj-err" id="pjErr"></div>
+    <button class="btn btn-primary gm-btn" id="pjNew">Buat Baru</button> <button class="btn btn-outline gm-btn" id="pjCp">Salin</button>
+    <p class="pj-note">Password dibuat di perangkatmu dan tidak dikirim ke mana pun.</p>`;
+  const sets = { pjUp: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', pjLo: 'abcdefghijklmnopqrstuvwxyz', pjNum: '0123456789', pjSym: '!@#$%^&*()-_=+[]{};:,.?' };
+  const pw = el.querySelector('#pjPw'), err = el.querySelector('#pjErr');
+  const rand = n => { const a = new Uint32Array(1), lim = Math.floor(4294967296 / n) * n; do { crypto.getRandomValues(a); } while (a[0] >= lim); return a[0] % n; };
+  function buat() {
+    const on = Object.keys(sets).filter(k => el.querySelector('#' + k).checked);
+    if (!on.length) { err.textContent = 'Pilih minimal satu jenis karakter.'; pw.textContent = ''; skor(0); return; }
+    err.textContent = '';
+    const len = +el.querySelector('#pjLen').value, all = on.map(k => sets[k]).join('');
+    let r = on.map(k => sets[k][rand(sets[k].length)]);
+    while (r.length < len) r.push(all[rand(all.length)]);
+    for (let i = r.length - 1; i > 0; i--) { const j = rand(i + 1); [r[i], r[j]] = [r[j], r[i]]; }
+    r = r.slice(0, len).join(''); pw.textContent = r;
+    skor(len * Math.log2(all.length));
+  }
+  function skor(bits) {
+    const lv = bits < 40 ? ['Lemah', '#ff5c8a', 25] : bits < 64 ? ['Cukup', '#ffb84d', 50] : bits < 90 ? ['Kuat', '#7be98a', 75] : ['Sangat kuat', '#00d9ff', 100];
+    const bar = el.querySelector('#pjBar'); bar.style.width = bits ? lv[2] + '%' : '0'; bar.style.background = lv[1];
+    el.querySelector('#pjLvl').textContent = bits ? 'Kekuatan: ' + lv[0] : '';
+  }
+  el.querySelector('#pjLen').oninput = e => { el.querySelector('#pjLenV').textContent = e.target.value; buat(); };
+  el.querySelectorAll('.pj-chk input').forEach(c => c.onchange = buat);
+  el.querySelector('#pjNew').onclick = buat;
+  el.querySelector('#pjCp').onclick = async e => { if (!pw.textContent) return;
+    try { await navigator.clipboard.writeText(pw.textContent); e.target.textContent = 'Tersalin ✓'; }
+    catch (x) { const r = document.createRange(); r.selectNodeContents(pw); const sl = getSelection(); sl.removeAllRanges(); sl.addRange(r); e.target.textContent = 'Teks dipilih, salin manual'; }
+    setTimeout(() => e.target.textContent = 'Salin', 1800); };
+  buat();
+} };
+
+// ====== WEBSITE BELAJAR JARINGAN ======
+(function () {
+  const OSI = [
+    { n: 7, nama: 'Application', fungsi: 'Memberi layanan jaringan langsung ke aplikasi yang dipakai pengguna, seperti browser dan email.', contoh: 'HTTP, DNS, FTP, SMTP', pdu: 'Data', alat: 'Komputer, server' },
+    { n: 6, nama: 'Presentation', fungsi: 'Mengatur format data, kompresi, dan enkripsi supaya data bisa dibaca oleh sisi penerima.', contoh: 'JPEG, ASCII, enkripsi data', pdu: 'Data', alat: 'Komputer, server' },
+    { n: 5, nama: 'Session', fungsi: 'Membuka, mengatur, dan menutup sesi komunikasi antara dua aplikasi.', contoh: 'NetBIOS, RPC', pdu: 'Data', alat: 'Komputer, server' },
+    { n: 4, nama: 'Transport', fungsi: 'Mengantar data antar proses memakai nomor port. TCP menjamin data sampai dengan urut, UDP lebih cepat tanpa jaminan itu.', contoh: 'TCP, UDP', pdu: 'Segment (TCP) / Datagram (UDP)', alat: 'Komputer, firewall' },
+    { n: 3, nama: 'Network', fungsi: 'Memberi alamat logis (alamat IP) dan memilih jalur terbaik agar paket sampai ke jaringan tujuan.', contoh: 'IP, ICMP (ping)', pdu: 'Packet', alat: 'Router' },
+    { n: 2, nama: 'Data Link', fungsi: 'Mengirim data antar perangkat dalam satu jaringan memakai alamat fisik (MAC).', contoh: 'Ethernet, Wi-Fi (802.11)', pdu: 'Frame', alat: 'Switch, access point' },
+    { n: 1, nama: 'Physical', fungsi: 'Mengirim bit mentah lewat media, berupa sinyal listrik, cahaya, atau gelombang radio.', contoh: 'Kabel UTP, serat optik, radio', pdu: 'Bit', alat: 'Kabel, hub, repeater' }
+  ];
+  const list = document.getElementById('osiList'), det = document.getElementById('osiDetail');
+  if (!list) return;
+  function pilih(n) {
+    const o = OSI.find(x => x.n === n);
+    list.querySelectorAll('.osi-layer').forEach(b => { const on = +b.dataset.n === n; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    det.innerHTML = '<h3>Lapisan ' + o.n + ': ' + o.nama + '</h3><p>' + o.fungsi + '</p>' +
+      '<div><span>Contoh</span><b>' + o.contoh + '</b></div><div><span>Satuan data</span><b>' + o.pdu + '</b></div><div><span>Perangkat</span><b>' + o.alat + '</b></div>';
+  }
+  list.innerHTML = OSI.map(o => '<button class="osi-layer" data-n="' + o.n + '" aria-pressed="false"><i>' + o.n + '</i>' + o.nama + '</button>').join('');
+  list.addEventListener('click', e => { const b = e.target.closest('.osi-layer'); if (b) pilih(+b.dataset.n); });
+  pilih(7);
+
+  const PORTS = [
+    ['20, 21', 'FTP', 'Transfer file antar komputer', 'TCP'], ['22', 'SSH', 'Remote login yang terenkripsi', 'TCP'],
+    ['23', 'Telnet', 'Remote login tanpa enkripsi', 'TCP'], ['25', 'SMTP', 'Mengirim email', 'TCP'],
+    ['53', 'DNS', 'Mengubah nama domain menjadi alamat IP', 'UDP / TCP'], ['67, 68', 'DHCP', 'Membagi alamat IP otomatis', 'UDP'],
+    ['80', 'HTTP', 'Membuka web tanpa enkripsi', 'TCP'], ['110', 'POP3', 'Mengambil email dari server', 'TCP'],
+    ['143', 'IMAP', 'Membaca email langsung di server', 'TCP'], ['443', 'HTTPS', 'Membuka web dengan enkripsi', 'TCP'],
+    ['3389', 'RDP', 'Remote desktop Windows', 'TCP']
+  ];
+  const body = document.getElementById('portBody'), q = document.getElementById('portQ'), empty = document.getElementById('portEmpty');
+  function tampil() {
+    const k = q.value.trim().toLowerCase();
+    const rows = PORTS.filter(r => !k || r.join(' ').toLowerCase().includes(k));
+    body.innerHTML = rows.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('');
+    empty.style.display = rows.length ? 'none' : 'block';
+  }
+  q.addEventListener('input', tampil); tampil();
+  document.querySelectorAll('#web-jaringan a[data-scroll]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+  }));
+})();
+
+GAMES.bil = { title: '🔢 Konverter Bilangan', init(el) {
+  el.innerHTML = `<div class="pj-row"><div style="flex:1.4"><label class="pj-lb" for="pjV">Angka</label><input class="pj-in" id="pjV" value="192" autocomplete="off" inputmode="text"></div>
+    <div><label class="pj-lb" for="pjB">Sistem</label><select class="pj-in" id="pjB"><option value="10">Desimal</option><option value="2">Biner</option><option value="8">Oktal</option><option value="16">Heksa</option></select></div></div>
+    <div class="pj-err" id="pjErr"></div><div class="pj-res" id="pjOut"></div>
+    <p class="pj-note">Contoh: 192 desimal = 11000000 biner = C0 heksa. Angka sangat besar juga didukung.</p>`;
+  const ok = { 10: /^\d+$/, 2: /^[01]+$/, 8: /^[0-7]+$/, 16: /^[0-9a-fA-F]+$/ }, pre = { 10: '', 2: '0b', 8: '0o', 16: '0x' };
+  const names = { 10: 'Desimal', 2: 'Biner', 8: 'Oktal', 16: 'Heksa' };
+  const err = el.querySelector('#pjErr'), out = el.querySelector('#pjOut'), inp = el.querySelector('#pjV'), sel = el.querySelector('#pjB');
+  function ubah() {
+    const base = +sel.value, v = inp.value.replace(/[\s_]/g, '');
+    if (!v) { err.textContent = ''; out.innerHTML = ''; return; }
+    if (v.length > 64) { err.textContent = 'Maksimal 64 karakter.'; out.innerHTML = ''; return; }
+    if (!ok[base].test(v)) { err.textContent = 'Angka tidak cocok dengan sistem ' + names[base] + '.'; out.innerHTML = ''; return; }
+    err.textContent = '';
+    const n = BigInt(pre[base] + v);
+    let bin = n.toString(2); bin = bin.padStart(Math.ceil(bin.length / 4) * 4, '0').replace(/(.{4})(?=.)/g, '$1 ');
+    const rows = [['Desimal', n.toString(10)], ['Biner', bin], ['Oktal', n.toString(8)], ['Heksa', n.toString(16).toUpperCase()]];
+    out.innerHTML = rows.map(r => '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>').join('');
+  }
+  inp.addEventListener('input', ubah); sel.addEventListener('change', ubah); ubah();
+} };
+
+GAMES.bmi = { title: '⚖️ Kalkulator BMI', init(el) {
+  el.innerHTML = `<div class="pj-row"><div><label class="pj-lb" for="pjW">Berat (kg)</label><input class="pj-in" id="pjW" type="number" min="10" max="300" step="any" value="60"></div>
+    <div><label class="pj-lb" for="pjH">Tinggi (cm)</label><input class="pj-in" id="pjH" type="number" min="50" max="250" step="any" value="165"></div></div>
+    <div class="pj-err" id="pjErr"></div><div class="pj-res" id="pjOut"></div>
+    <p class="pj-note">Kategori memakai standar WHO untuk orang dewasa. Untuk usia di bawah 18 tahun, penilaian memakai grafik pertumbuhan khusus anak dan remaja. Hasil ini hanya perkiraan, bukan diagnosis.</p>`;
+  const err = el.querySelector('#pjErr'), out = el.querySelector('#pjOut');
+  function hitung() {
+    const w = parseFloat(el.querySelector('#pjW').value), h = parseFloat(el.querySelector('#pjH').value);
+    if (!(w >= 10 && w <= 300) || !(h >= 50 && h <= 250)) { err.textContent = 'Isi berat 10 sampai 300 kg dan tinggi 50 sampai 250 cm.'; out.innerHTML = ''; return; }
+    err.textContent = '';
+    const bmi = w / Math.pow(h / 100, 2);
+    const kat = bmi < 18.5 ? 'Berat badan kurang' : bmi < 25 ? 'Berat badan normal' : bmi < 30 ? 'Berat badan berlebih' : 'Obesitas';
+    out.innerHTML = '<div><span>BMI</span><b>' + bmi.toFixed(1) + '</b></div><div><span>Kategori</span><b>' + kat + '</b></div><div><span>Rentang normal</span><b>18,5 sampai 24,9</b></div>';
+  }
+  el.querySelectorAll('input').forEach(i => i.addEventListener('input', hitung)); hitung();
+} };
+
+GAMES.acak = { title: '🎲 Pengacak Nama', init(el) {
+  el.innerHTML = `<label class="pj-lb" for="pjN">Daftar nama (satu nama per baris)</label>
+    <textarea class="pj-in" id="pjN" rows="6" style="resize:vertical">Andi
+Budi
+Citra
+Dewi
+Eko</textarea>
+    <div class="pj-err" id="pjErr"></div>
+    <button class="btn btn-primary gm-btn" id="pjPick">Pilih 1 Nama</button> <button class="btn btn-outline gm-btn" id="pjShuf">Acak Urutan</button>
+    <div class="pj-pw" id="pjR" aria-live="polite" style="margin-top:14px;font-family:inherit;font-size:1.1em">Klik salah satu tombol di atas.</div>`;
+  const rand = n => { const a = new Uint32Array(1), lim = Math.floor(4294967296 / n) * n; do { crypto.getRandomValues(a); } while (a[0] >= lim); return a[0] % n; };
+  const names = () => el.querySelector('#pjN').value.split('\n').map(x => x.trim()).filter(Boolean);
+  const err = el.querySelector('#pjErr'), res = el.querySelector('#pjR');
+  const esc = t => t.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  el.querySelector('#pjPick').onclick = () => { const n = names();
+    if (n.length < 1) { err.textContent = 'Isi minimal satu nama.'; return; } err.textContent = '';
+    res.innerHTML = 'Terpilih: <b>' + esc(n[rand(n.length)]) + '</b>'; };
+  el.querySelector('#pjShuf').onclick = () => { const n = names();
+    if (n.length < 2) { err.textContent = 'Isi minimal dua nama untuk diacak.'; return; } err.textContent = '';
+    for (let i = n.length - 1; i > 0; i--) { const j = rand(i + 1); [n[i], n[j]] = [n[j], n[i]]; }
+    res.innerHTML = n.map((x, i) => (i + 1) + '. ' + esc(x)).join('<br>'); };
+} };
+
+GAMES.pomo = { title: '🍅 Timer Pomodoro', init(el) {
+  el.innerHTML = `<div class="gm-info" id="pjMode">Fokus</div>
+    <div style="font-size:3.2em;font-weight:800;font-variant-numeric:tabular-nums;margin:6px 0 14px" id="pjTime" aria-live="off">25:00</div>
+    <div class="pj-bar"><i id="pjBar" style="background:var(--accent)"></i></div>
+    <button class="btn btn-primary gm-btn" id="pjSt">Mulai</button> <button class="btn btn-outline gm-btn" id="pjRs">Ulangi</button>
+    <div class="pj-row" style="margin-top:14px"><button class="btn btn-outline gm-btn" id="pjF">Fokus 25</button><button class="btn btn-outline gm-btn" id="pjB">Istirahat 5</button></div>
+    <p class="pj-note">Teknik Pomodoro: belajar fokus 25 menit, lalu istirahat 5 menit. Biarkan halaman ini tetap terbuka agar hitungannya berjalan.</p>`;
+  const modes = { f: ['Fokus', 25 * 60], b: ['Istirahat', 5 * 60] };
+  let m = 'f', total = modes.f[1], sisa = total, t = null, akhir = 0;
+  const $ = id => el.querySelector(id), fmt = s => String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+  function tampil() { $('#pjTime').textContent = fmt(sisa); $('#pjMode').textContent = modes[m][0]; $('#pjBar').style.width = (100 * (total - sisa) / total) + '%'; }
+  function stop() { clearInterval(t); t = null; $('#pjSt').textContent = 'Mulai'; }
+  function set(k) { stop(); m = k; total = sisa = modes[k][1]; tampil(); }
+  function tick() { sisa = Math.max(0, Math.round((akhir - Date.now()) / 1000)); tampil();
+    if (sisa === 0) { stop(); $('#pjMode').textContent = m === 'f' ? 'Selesai! Saatnya istirahat 🎉' : 'Istirahat selesai, ayo fokus lagi 💪'; } }
+  $('#pjSt').onclick = () => { if (t) { stop(); return; } if (sisa === 0) sisa = total;
+    akhir = Date.now() + sisa * 1000; t = setInterval(tick, 250); $('#pjSt').textContent = 'Jeda'; };
+  $('#pjRs').onclick = () => set(m);
+  $('#pjF').onclick = () => set('f'); $('#pjB').onclick = () => set('b');
+  tampil();
+  return () => clearInterval(t);
+} };
 </script>
 </body>
 </html>
